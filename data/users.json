@@ -1,0 +1,18 @@
+[
+    {
+        "id": 1,
+        "username": "admin",
+        "hashed_password": "$2b$12$/OIUZ1alNOEF.e6DNGKCHOkz9yyhG34c4HPnYW/cn/e3/vcQmteGi",
+        "is_admin": true,
+        "is_active": true,
+        "created_at": "2026-02-19T10:31:07.315466"
+    },
+    {
+        "id": 2,
+        "username": "testuser",
+        "hashed_password": "$2b$12$2XbWPJastzouKxvsPeKYEeqgestF.pRit.YhrdWtcXXliNA/Xkmpa",
+        "is_admin": false,
+        "is_active": true,
+        "created_at": "2026-02-19T11:34:15.782383"
+    }
+]
